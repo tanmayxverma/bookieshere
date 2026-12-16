@@ -478,7 +478,7 @@ export function V2RoomsTab({ currentUser, timer, roomSession }: Props) {
       setAiThinking(true);
       try {
         const clientKey = import.meta.env.VITE_OPENROUTER_API_KEY;
-        const clientModel = import.meta.env.VITE_OPENROUTER_MODEL || "google/gemini-2.0-flash-001";
+        const clientModel = import.meta.env.VITE_OPENROUTER_MODEL || "nvidia/nemotron-3.5-super-vl:free";
         let resp: Response;
 
         if (clientKey && clientKey.trim() !== '') {

@@ -64,7 +64,7 @@ serve(async (req) => {
                    Deno.env.get("OPENROUTER_KEY") || 
                    Deno.env.get("LOVABLE_API_KEY");
                    
-    const model = Deno.env.get("OPENROUTER_MODEL") || "google/gemini-2.0-flash-001";
+    const model = Deno.env.get("OPENROUTER_MODEL") || "nvidia/nemotron-3.5-super-vl:free";
 
     if (!apiKey) {
       console.error("OPENROUTER_API_KEY missing from edge function environment secrets");

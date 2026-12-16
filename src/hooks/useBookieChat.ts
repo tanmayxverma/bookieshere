@@ -93,7 +93,7 @@ export function useBookieChat() {
 
       // Check if direct OpenRouter API key is configured in client environment
       const clientOpenRouterKey = import.meta.env.VITE_OPENROUTER_API_KEY;
-      const clientOpenRouterModel = import.meta.env.VITE_OPENROUTER_MODEL || "google/gemini-2.0-flash-001";
+      const clientOpenRouterModel = import.meta.env.VITE_OPENROUTER_MODEL || "nvidia/nemotron-3.5-super-vl:free";
 
       // Live knowledge + per-student context, rebuilt for every message so the
       // AI always works from the site's real data and the student's real state.
