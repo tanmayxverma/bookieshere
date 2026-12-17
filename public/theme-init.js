@@ -8,3 +8,8 @@
     }
   } catch (e) {}
 })();
+
+(function () {
+  var links = document.querySelectorAll("link[data-async-font]");
+  for (var i = 0; i < links.length; i++) links[i].media = "all";
+})();

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Sparkles, Activity, ShieldCheck } from 'lucide-react';
-import logo from '@/assets/logo.png';
+import logo from '@/assets/logo.jpg';
 
 export function YPTLoadingSkeleton() {
   const [stepIndex, setStepIndex] = useState(0);

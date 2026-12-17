@@ -4,7 +4,7 @@ import { Sparkles, Loader2, UserCircle2, Mail, Lock, ChevronLeft } from "lucide-
 import { useToast } from "@/hooks/use-toast";
 import { useAuth } from "@/hooks/useAuth";
 import { useProfile } from "@/hooks/useProfile";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.jpg";
 import { cn } from "@/lib/utils";
 
 const GoogleIcon = () => (

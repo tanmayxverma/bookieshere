@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 import { Send, PlusCircle } from "lucide-react";
 import { AdminLoginModal } from "@/components/Admin/AdminLoginModal";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.jpg";
 
 export function Footer() {
   const year = new Date().getFullYear();

@@ -7,7 +7,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useProfile, TARGET_CATEGORIES, type TargetCategory } from "@/hooks/useProfile";
 import { AvatarUploader } from "@/components/Profile/AvatarUploader";
 import { validateName } from "@/types/ypt";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.jpg";
 
 export default function Onboarding() {
   const navigate = useNavigate();

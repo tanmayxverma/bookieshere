@@ -10,7 +10,7 @@ import { NotificationBell } from "@/components/Notifications/NotificationBell";
 import { useProfile } from "@/hooks/useProfile";
 import { useUserStreak } from "@/hooks/useUserStreak";
 import { UpgradeModal } from "@/components/Auth/UpgradeModal";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.jpg";
 import { cn } from "@/lib/utils";
 
 interface NavLinkItem {
