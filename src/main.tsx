@@ -3,6 +3,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import App from "./App.tsx";
 import "./index.css";
+import "sonner/dist/styles.css";
 
 // Apply saved Lite Mode preference before render (avoids flash of heavy UI)
 try {
