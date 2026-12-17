@@ -57,24 +57,8 @@
   ],
   "rewrites": [
     {
-      "destination": "/404.html",
-      "source": "/.env"
-    },
-    {
-      "destination": "/404.html",
-      "source": "/.git/(.*)"
-    },
-    {
-      "destination": "/404.html",
-      "source": "/.svn/(.*)"
-    },
-    {
-      "destination": "/404.html",
-      "source": "/.aws/(.*)"
-    },
-    {
-      "destination": "/index.html",
-      "source": "/(.*)"
+      "source": "/((?!\\.env|\\.git/|\\.svn/|\\.aws/).*)",
+      "destination": "/index.html"
     }
   ]
 }
