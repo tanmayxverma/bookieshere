@@ -57,7 +57,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!\\.env|\\.git/|\\.svn/|\\.aws/).*)",
+      "source": "/((?!\\.env|\\.git/|\\.svn/|\\.aws/|assets/).*)",
       "destination": "/index.html"
     }
   ]

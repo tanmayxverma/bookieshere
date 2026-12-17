@@ -1,5 +1,6 @@
 import React, { Component, ErrorInfo, ReactNode } from 'react';
 import { AlertTriangle, RefreshCw, Home } from 'lucide-react';
+import { isChunkLoadError, reloadOnceForChunkError } from '@/lib/chunkReload';
 
 interface Props {
   children: ReactNode;
@@ -23,6 +24,11 @@ export class ErrorBoundary extends Component<Props, State> {
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
     console.error('Uncaught error caught by ErrorBoundary:', error, errorInfo);
+    if (isChunkLoadError(error)) {
+      // Stale tab after a deployment: reload once for fresh chunks
+      // instead of showing the error card.
+      reloadOnceForChunkError();
+    }
   }
 
   public componentDidUpdate(prevProps: Props) {

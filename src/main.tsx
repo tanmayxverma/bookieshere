@@ -2,6 +2,7 @@ import { createRoot } from "react-dom/client";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import App from "./App.tsx";
+import { reloadOnceForChunkError } from "./lib/chunkReload";
 import "./index.css";
 import "sonner/dist/styles.css";
 
@@ -13,6 +14,11 @@ try {
 } catch {
   /* ignore */
 }
+
+window.addEventListener("vite:preloadError", (event) => {
+  event.preventDefault();
+  reloadOnceForChunkError();
+});
 
 createRoot(document.getElementById("root")!).render(
   <>
